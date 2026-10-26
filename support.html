@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поддержка — Пинг</title>
+<style>
+  :root { --text:#1b2440; --muted:#5e6980; --line:#e3e7ee; --accent:#2f6bea; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px 20px 72px;
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+    color:var(--text); background:#fff; }
+  main { max-width:720px; margin:0 auto; }
+  .brand { display:flex; align-items:center; gap:12px;
+    padding-bottom:20px; margin-bottom:28px; border-bottom:1px solid var(--line); }
+  .mark { width:38px; height:38px; border-radius:11px; flex:0 0 38px; background:#1b2440;
+    position:relative; overflow:hidden; }
+  .brand b { font-size:17px; }
+  .brand span { color:var(--muted); font-size:13px; display:block; font-weight:400; }
+  h1 { font-size:27px; line-height:1.25; margin:0 0 6px; }
+  h2 { font-size:19px; margin:34px 0 10px; }
+  p { margin:0 0 14px; } ul { margin:0 0 14px; padding-left:22px; } li { margin-bottom:6px; }
+  a { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--line); margin:30px 0; }
+  .date { color:var(--muted); font-size:14px; margin:0 0 26px; }
+  footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--line);
+           color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">
+    <img class="mark" src="icon.png" width="38" height="38" alt="">
+    <div><b>Пинг</b><span>качество связи и Wi-Fi для Android · от Кронида</span></div>
+  </div>
+  <h1>Поддержка</h1>
+  <p>Пишите на <a href="mailto:info@reotest.ru">info@reotest.ru</a> — отвечаем в течение двух рабочих дней. Укажите модель телефона и версию Android: так быстрее.</p>
+
+  <h2>Почему приложение не меряет скорость?</h2>
+  <p>Скорость меняется от замера к замеру и почти ничего не говорит о том, рвёт ли звонок и «телепортирует» ли в игре. За это отвечают задержка, её разброс (джиттер) и потери пакетов — их «Пинг» и меряет. Заодно приложение не тратит ваш трафик на скачивание тестовых файлов.</p>
+
+  <h2>Фоновая проверка не работает (Xiaomi, Redmi, POCO)</h2>
+  <p>На этих телефонах автозапуск приложений выключен по умолчанию, и после смахивания из «Недавних» фоновые проверки не запускаются вовсе. В «Пинге» откройте «Ещё» → «Фоновая проверка» → «Автозапуск» и включите переключатель. При включении телефон закроет «Пинг» — откройте его ещё раз, и проверки пойдут.</p>
+  <p>На других телефонах помогает снять для «Пинга» ограничение батареи: «Ещё» → «Батарея».</p>
+
+  <h2>Зачем разрешение на местоположение?</h2>
+  <p>Android показывает имя Wi-Fi-сети и сети вокруг только приложениям с этим разрешением. Координаты «Пингу» не нужны, он их не запрашивает и никуда не передаёт. Подробнее — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+
+  <h2>Как добавить плитку в шторку?</h2>
+  <p>«Ещё» → «Плитка в шторке» → «Добавить». Если кнопка не сработала, опустите шторку, нажмите карандаш и перетащите плитку «Пинг» наверх. Касание плитки запускает короткую проверку, результат виден прямо на плитке.</p>
+
+  <h2>Как показать лог провайдеру?</h2>
+  <p>«История» → «Выгрузить лог для провайдера» → «Отчёт». В отчёте — итоги за период, худшие часы и все обрывы, а если вы на Wi-Fi — задержка до роутера: по ней видно, что сеть в квартире в порядке.</p>
+
+  <h2>Как удалить свои данные?</h2>
+  <p>«Ещё» → «Стереть всю историю». Или удалите приложение — вместе с ним удаляются все замеры.</p>
+  <footer>ООО «РеоТест» · бренд «Кронид» · <a href="mailto:info@reotest.ru">info@reotest.ru</a> · <a href="index.html">все документы</a></footer>
+</main>
+</body>
+</html>
